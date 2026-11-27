@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #18243a;
+    background: #edf1fa;
+}
+.header, .footer { padding: 20px; }
+h1 { margin: 0 0 12px; font-size: 2rem; color: #253d70; }
+.section { margin: 16px; padding: 20px; background: #fff; border-radius: 12px; }
+.footer { background: #243758; color: #fff; }
+.accent { color: #754099; }
+a { color: #184b9b; text-decoration: underline; }
